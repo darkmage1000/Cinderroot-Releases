@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cinderroot</title>
+<meta name="description" content="A free 2D sandbox about digging down. Build a home, find better gear, beat 22 bosses and reach the fire under the world, alone or with friends. For Windows and Android.">
+<meta property="og:title" content="Cinderroot">
+<meta property="og:description" content="A free 2D sandbox about digging down. Build, explore and fight your way to the fire under the world. Windows and Android.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://darkmage1000.github.io/Cinderroot-Releases/">
+<meta property="og:image" content="https://darkmage1000.github.io/Cinderroot-Releases/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b120c">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Jersey+15&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero" id="surface">
+  <picture><source media="(max-width:700px)" srcset="img/hero-s.webp"><img class="back" src="img/hero.webp" alt="A traveler and a neighbor standing among tall trees on a green hillside" width="1920" height="1009" fetchpriority="high"></picture>
+  <nav aria-label="Sections">
+    <a href="#trailer">Trailer</a><a href="#lands">Lands</a><a href="#below">Below</a><a href="#bosses">Bosses</a><a href="#friends">Co-op</a><a href="#download">Download</a>
+  </nav>
+  <h1><img src="img/logo.png" alt="Cinderroot" width="928" height="232"></h1>
+  <div class="start">
+    <p>Build a home, arm yourself, and dig until you find what is burning under the world.</p>
+    <div class="buttons">
+      <a class="button" data-for="windows" href="https://github.com/darkmage1000/Cinderroot-Releases/releases/latest/download/Cinderroot.exe">Download for Windows</a>
+      <a class="button second" data-for="android" href="https://github.com/darkmage1000/Cinderroot-Releases/releases/latest/download/Cinderroot.apk">Download for Android</a>
+    </div>
+    <small>Free<span id="version">, version 1.5.0</span></small>
+  </div>
+</header>
+
+<main>
+<section class="dirt first" id="trailer">
+  <div class="in">
+    <div class="film big"><video controls preload="none" playsinline poster="img/poster-trailer.webp" src="video/trailer.mp4" aria-label="Cinderroot gameplay trailer"></video></div>
+  </div>
+</section>
+
+<section class="dirt" id="lands">
+  <div class="in">
+    <h2>Six lands up top</h2>
+    <p class="lead">Every world is made fresh when you start it. The largest is 4,200 blocks wide, with a coast at each end and a storm on its way over.</p>
+    <div class="shots six">
+      <figure><a href="img/forest.webp"><img loading="lazy" src="img/forest.webp" alt="Trees under a violet evening sky" width="1280" height="673"></a><figcaption><b>Greenwold</b> Where you wake up. Calm by day.</figcaption></figure>
+      <figure><a href="img/snow.webp"><img loading="lazy" src="img/snow.webp" alt="Northern lights over a snowy peak" width="1280" height="673"></a><figcaption><b>Paleholt</b> Northern lights, and something singing in the ice.</figcaption></figure>
+      <figure><a href="img/desert.webp"><img loading="lazy" src="img/desert.webp" alt="A player riding a long-legged bird along an oasis" width="1280" height="673"></a><figcaption><b>Dunes of Orr</b> Feed a Dunestrider and it lets you ride.</figcaption></figure>
+      <figure><a href="img/coast.webp"><img loading="lazy" src="img/coast.webp" alt="Palms and a reef below a pink sunset" width="1280" height="673"></a><figcaption><b>The Saltreach</b> Shipwrecks, reefs and a trench with a bell in it.</figcaption></figure>
+      <figure><a href="img/wild.webp"><img loading="lazy" src="img/wild.webp" alt="Dense jungle with hanging vines and glowing flowers" width="1280" height="673"></a><figcaption><b>The Bloomwild</b> Pretty. Most of it bites.</figcaption></figure>
+      <figure><a href="img/sky.webp"><img loading="lazy" src="img/sky.webp" alt="A ruined castle on a floating island" width="1280" height="720"></a><figcaption><b>The Sky Isles</b> Build up, grow wings, or find the wind that carries you.</figcaption></figure>
+    </div>
+
+    <div class="pair">
+      <div class="film"><video controls preload="none" playsinline poster="img/poster-home.webp" src="video/home.mp4" aria-label="Building homes, farm animals and summoned allies"></video></div>
+      <div>
+        <h3>Put up a roof and someone moves in</h3>
+        <p>Close off a room, hang a light, add a table and a chair. Ten neighbors will come looking: a smith who reworks your weapons, a tailor with the dyes, a rancher, a busker, and each of them has a story to work through with you.</p>
+        <p>Furnish in any of eighteen styles, keep animals, brew tonics, fish, wire up traps, lay rails.</p>
+      </div>
+    </div>
+    <div class="pair turn">
+      <div class="film"><video controls preload="none" playsinline poster="img/poster-invasions.webp" src="video/invasions.mp4" aria-label="The Tin Company and the Paper Host attacking a village"></video></div>
+      <div>
+        <h3>Then defend it</h3>
+        <p>Rifts open beside your home and an army steps out: tin soldiers, folded paper, or an hour that never happened. Your neighbors fight next to you. If one falls, they are back by dawn.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stone" id="below">
+  <div class="in">
+    <h2>A carnival no one shut down</h2>
+    <p class="lead">Somewhere under the first forest the Underfair stands dark. Get the organ playing and the lights come on, one bulb after another. The rides run and the prizes are real.</p>
+  </div>
+  <a class="wide" href="img/fair.webp"><img loading="lazy" src="img/fair.webp" alt="The Underfair: a ferris wheel, a duck shooting stall and an organ, lit by strings of colored lights" width="1280" height="673"></a>
+  <div class="in">
+    <div class="shots three">
+      <figure><a href="img/winding.webp"><img loading="lazy" src="img/winding.webp" alt="Brick corridors with flame jets and a crusher" width="1280" height="673"></a><figcaption><b>The Winding</b> A labyrinth of about 150 rooms, with crushers, millstones and a boss at the end.</figcaption></figure>
+      <figure><a href="img/lumen.webp"><img loading="lazy" src="img/lumen.webp" alt="Giant pink mushrooms glowing in a dark cave" width="1280" height="673"></a><figcaption><b>The Lumen Hollows</b> Glowing caps taller than houses.</figcaption></figure>
+      <figure><a href="img/court.webp"><img loading="lazy" src="img/court.webp" alt="A mossy ruin with treasure chests" width="1280" height="673"></a><figcaption><b>The Drowned Court</b> It had gardeners once. Then the garden had them.</figcaption></figure>
+    </div>
+    <p class="more">Also down there: crystal geodes, webbed hollows, flooded grottos, marble halls with statues that don't always stay put, and bonebeds where you chip fossils out by hand.</p>
+  </div>
+</section>
+
+<section class="deep" id="deep">
+  <div class="in">
+    <h2>New in 1.5: five places far below</h2>
+    <p class="lead">Medium and large worlds go deep enough to hold them. No two play by the same rules.</p>
+    <div class="film big"><video controls preload="none" playsinline poster="img/poster-deep.webp" src="video/deep.mp4" aria-label="The five deep places"></video></div>
+    <div class="shots five">
+      <figure><a href="img/drift.webp"><img loading="lazy" src="img/drift.webp" alt="Islands of rock floating in a blue cavern" width="1280" height="720"></a><figcaption><b>Driftstone Hollow</b> You weigh a third of what you did. Jump between floating islands.</figcaption></figure>
+      <figure><a href="img/kettles.webp"><img loading="lazy" src="img/kettles.webp" alt="Terraced hot pools with steam vents" width="1280" height="720"></a><figcaption><b>The Kettles</b> The pools heal. The vents throw you at the ceiling.</figcaption></figure>
+      <figure><a href="img/chime.webp"><img loading="lazy" src="img/chime.webp" alt="Stone chimes hanging in a green hall" width="1280" height="720"></a><figcaption><b>The Chime Gallery</b> Play back the five notes the stone hums.</figcaption></figure>
+      <figure><a href="img/glass.webp"><img loading="lazy" src="img/glass.webp" alt="A player facing their own reflection beside a dark mirror" width="1280" height="720"></a><figcaption><b>The Nightglass Hall</b> Look in the mirror and fight who looks back.</figcaption></figure>
+      <figure><a href="img/understory.webp"><img loading="lazy" src="img/understory.webp" alt="Pale fruit trees growing on moss in a cave" width="1280" height="720"></a><figcaption><b>The Understory</b> An orchard where nothing wants to hurt you.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="ember" id="bosses">
+  <div class="in">
+    <h2>Twenty-two bosses</h2>
+    <p class="lead">A worm with a crown, a choir made of ice, a snail that has been walking the same round for a very long time. Each leaves its own weapons, armor and a portrait for your wall.</p>
+    <div class="film big"><video controls preload="none" playsinline poster="img/poster-bosses.webp" src="video/bosses.mp4" aria-label="Fights with Brinehold, Verdessa, Orr and Isveil"></video></div>
+    <ul class="faces" id="faces"></ul>
+    <div class="pair text">
+      <div>
+        <h3>Blade, bow, staff or a pack of your own</h3>
+        <p>Early metals make gear for all four ways to fight. Later ones ask you to choose, and the best pieces have to be won more than once. Summons find their own way through caves, and take orders.</p>
+      </div>
+      <dl>
+        <div><dt>weapons</dt><dd>184</dd></div>
+        <div><dt>creatures</dt><dd>97</dd></div>
+        <div><dt>recipes</dt><dd>1,300</dd></div>
+        <div><dt>fish</dt><dd>41</dd></div>
+        <div><dt>songs to collect</dt><dd>36</dd></div>
+        <div><dt>achievements</dt><dd>135</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="root" id="friends">
+  <div class="in">
+    <div class="pair">
+      <a class="still" href="img/coop.webp"><img loading="lazy" src="img/coop.webp" alt="Three players fighting Mossmaw together in the forest" width="1280" height="673"></a>
+      <div>
+        <h2>Bring friends</h2>
+        <p>Up to eight can share a world, on Windows and Android together. One of you hosts and sends an invite code. There is no server to rent and no account to make.</p>
+        <p>Your character is yours. Take it into a friend's world, keep everything you find, and bring it home.</p>
+        <p class="note">If you both sit behind very strict routers, a free tool like Tailscale gets you connected.</p>
+      </div>
+    </div>
+  </div>
+  <div class="hearth" id="download">
+    <img class="back" loading="lazy" src="img/hearth.webp" alt="" width="1920" height="1009">
+    <div class="in">
+      <h2>Start digging</h2>
+      <div class="get">
+        <div>
+          <a class="button" href="https://github.com/darkmage1000/Cinderroot-Releases/releases/latest/download/Cinderroot.exe">Download for Windows</a>
+          <small>One file, <span data-size="exe">178 MB</span>. Nothing to install.</small>
+          <p>Put it in a folder of its own and double-click it. If Windows says it "protected your PC", choose <b>More info</b>, then <b>Run anyway</b>. That shows up because the game isn't signed.</p>
+        </div>
+        <div>
+          <a class="button second" href="https://github.com/darkmage1000/Cinderroot-Releases/releases/latest/download/Cinderroot.apk">Download for Android</a>
+          <small>64-bit phones, <span data-size="apk">100 MB</span></small>
+          <p>Open the file and allow installs from that source if your phone asks. The game has its own touch controls, and controllers work too.</p>
+        </div>
+      </div>
+      <p>New versions show up on the <b>Updates</b> button in the main menu. Your characters and worlds stay.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <p>Cinderroot is made with the <a href="https://godotengine.org">Godot Engine</a>. All names, creatures and art are its own.</p>
+    <p><a href="https://github.com/darkmage1000/Cinderroot-Releases/releases">All versions and what changed</a> <a href="#surface">Back to the surface</a></p>
+  </div>
+</footer>
+
+<aside class="gauge" aria-hidden="true"><i></i></aside>
+<dialog id="look" aria-label="Screenshot"><img alt=""><p></p><button type="button">Close</button></dialog>
+<script src="site.js"></script>
+</body>
+</html>

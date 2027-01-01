@@ -2,6 +2,8 @@
 
 A 2D sandbox action RPG: dig, build, craft and battle bosses on the way down to the Cinderroot, solo or with friends.
 
+**[See screenshots and gameplay videos](https://darkmage1000.github.io/Cinderroot-Releases/)**
+
 **[Download the newest version](https://github.com/darkmage1000/Cinderroot-Releases/releases/latest)**
 
 ## Windows
@@ -17,4 +19,4 @@ Keep it in a folder of its own, such as one on your Desktop. The game needs to b
 ## Updates
 The main menu has an **Updates** button that turns gold when there's a newer version. Your characters and worlds stay. To play together, everyone needs the same version.
 
-This page only holds the finished game. Cinderroot is made with the [Godot Engine](https://godotengine.org); its licenses are in the game under Settings > Screen > Licenses.
+This page only holds the finished game and its website. Cinderroot is made with the [Godot Engine](https://godotengine.org); its licenses are in the game under Settings > Screen > Licenses.
